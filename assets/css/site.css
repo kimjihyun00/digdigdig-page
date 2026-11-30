@@ -437,6 +437,12 @@ footer {
   color: rgb(23 23 23 / 0.6);
 }
 
+.footer-nav {
+  gap: 8px;
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
 footer p {
   margin: 0;
 }
