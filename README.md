@@ -54,6 +54,8 @@ This is a static site with no build step. GitHub Pages serves the HTML files dir
 
 ```text
 index.html             Landing page
+404.html               Custom GitHub Pages not-found page
+help.html              Getting started and troubleshooting
 privacy.html           Privacy policy
 updates.html           Release notes
 assets/css/site.css    Shared styles
@@ -61,7 +63,7 @@ assets/fonts/          Local Roboto fonts
 assets/images/         Page and README images
 ```
 
-Keep page links relative so the site works from the GitHub Pages project path. Add release notes to [updates.html](updates.html).
+Keep page links relative so the site works from the GitHub Pages project path. The 404 page sets its base URL to `/digdigdig-page/` so links still work when GitHub Pages serves it for a nested missing path. Add release notes to [updates.html](updates.html).
 
 ## Contact
 
