@@ -422,6 +422,11 @@ li {
   margin-top: 0;
 }
 
+.not-found-page footer {
+  width: 100%;
+  max-width: none;
+}
+
 /* Footer */
 footer {
   max-width: 926px;
